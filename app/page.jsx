@@ -1,5 +1,5 @@
 'use client';
-import { assets } from '@/assets/assets'
+import { assets } from '@/assets/assets'   
 
 import Message from "@/components/Message";
 import PromptBox from "@/components/PromptBox";
